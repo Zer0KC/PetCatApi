@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PetCatApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+942e84c3ba24a4c5fa8485278f19998847bcb729")]
 [assembly: System.Reflection.AssemblyProductAttribute("PetCatApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PetCatApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

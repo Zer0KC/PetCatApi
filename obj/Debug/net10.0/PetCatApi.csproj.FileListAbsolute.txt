@@ -163,3 +163,4 @@ D:\Nic_Zero\DSII\Nova pasta\PetCatApi\obj\Debug\net10.0\refint\PetCatApi.dll
 D:\Nic_Zero\DSII\Nova pasta\PetCatApi\obj\Debug\net10.0\PetCatApi.pdb
 D:\Nic_Zero\DSII\Nova pasta\PetCatApi\obj\Debug\net10.0\PetCatApi.genruntimeconfig.cache
 D:\Nic_Zero\DSII\Nova pasta\PetCatApi\obj\Debug\net10.0\ref\PetCatApi.dll
+D:\Nic_Zero\DSII\Nova pasta\PetCatApi\obj\Debug\net10.0\PetCatApi.sourcelink.json
